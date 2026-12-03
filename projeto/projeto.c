@@ -106,7 +106,7 @@ void listagem_prioridade() {
 }
 
 /* =========================================================
-   FUNÇÃO 8: LISTAGEM POR STATUS (sua)
+   FUNÇÃO 8: LISTAGEM POR STATUS (felipe)
    ========================================================= */
 void listagem_status() {
     int escolha;                 /* status escolhido pelo usuário */
@@ -152,7 +152,7 @@ void listagem_status() {
 }
 
 /* =========================================================
-   FUNÇÃO 9: INDICADORES (sua)
+   FUNÇÃO 9: INDICADORES (felipe)
    ========================================================= */
 void indicadores() {
     int total = 0;          /* contador: todas as fichas válidas */
